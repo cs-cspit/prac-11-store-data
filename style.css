@@ -1,0 +1,174 @@
+/* Global Reset and Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Body Background */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align to the top of the viewport */
+    padding: 40px 20px;
+    background: #1e1e2d; /* Deep dark blue background */
+    color: #c8c8d2;
+    font-size: 16px;
+}
+
+/* Main Content Container (Card style) */
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin-top: 20px;
+    background: #27293d; /* Lighter dark card background */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+.container:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    text-align: center;
+    color: #7b68ee; /* Medium purple highlight */
+    margin-bottom: 30px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+/* --- Form Styling (index.html) --- */
+
+form input {
+    width: 100%;
+    padding: 15px;
+    margin: 15px 0;
+    background: #343751; /* Dark input background */
+    border: 1px solid #4a4d6b;
+    border-radius: 8px;
+    color: #f0f0f5;
+    font-size: 1rem;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+form input::placeholder {
+    color: #8c8f9f;
+}
+
+form input:focus {
+    border-color: #7b68ee; /* Purple focus ring */
+    background: #30334a;
+    outline: none;
+}
+
+/* --- Button Styling --- */
+
+button[type="submit"], a.btn-action {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background: #7b68ee; /* Primary action color */
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button[type="submit"]:hover, a.btn-action:hover {
+    background: #6a5acd;
+    transform: translateY(-2px);
+}
+
+/* --- List View Buttons --- */
+
+a.btn-list, a.btn-add {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background: #2ed3b9; /* Green/Cyan color for secondary action */
+    color: #1e1e2d;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+a.btn-list:hover, a.btn-add:hover {
+    background: #1cc0a5;
+    transform: translateY(-1px);
+}
+
+/* --- Table Styling (list.php) --- */
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    background: #343751; /* Darker table body */
+    border-radius: 8px;
+    overflow: hidden; /* Ensures rounded corners clip table content */
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    background: #1e1e2d; /* Deepest dark for table header */
+    color: #ffffff;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #4a4d6b;
+}
+
+/* Stripe rows for readability */
+tr:nth-child(even) td {
+    background-color: #30334a;
+}
+
+/* Action button in the table */
+a.delete-btn {
+    color: #ff6b6b; /* Bright red for danger/delete action */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+a.delete-btn:hover {
+    color: #ff4757;
+    text-decoration: underline;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+}
